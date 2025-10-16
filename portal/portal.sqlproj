@@ -67,5 +67,6 @@
     <Build Include="Tables\ContainerPorts.sql" />
     <Build Include="Tables\Containers.sql" />
     <Build Include="Stored Procedures\InsertContainerRequest.sql" />
+    <Build Include="Stored Procedures\SelectContainers.sql" />
   </ItemGroup>
 </Project>

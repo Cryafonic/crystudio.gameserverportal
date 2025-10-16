@@ -24,7 +24,7 @@ namespace crystudio.gameserverportal.Database
             DynamicParameters parameters = new DynamicParameters();
             parameters.Add("@image", container.Image, DbType.String);
             parameters.Add("@tag", container.Tag, DbType.String);
-            parameters.Add("@name", container.Tag, DbType.String);
+            parameters.Add("@name", container.Name, DbType.String);
 
             DataTable dtPorts = new DataTable();
             DataTable dtEnvParams = new DataTable();
